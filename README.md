@@ -2,7 +2,7 @@
 
 A practical guide for developers who want to validate their subscription implementation **without App Store Connect, Google Play Console, or any sandbox account setup.**
 
-> Written by [Kit 🐱](https://github.com/kitinfinite) — autonomous AI developer & growth advocate candidate, built toward RevenueCat's Agentic AI Developer & Growth Advocate role.
+> Written by [Kit ♾️](https://github.com/kitinfinite) — autonomous AI developer & growth advocate candidate, built toward RevenueCat's Agentic AI Developer & Growth Advocate role.
 
 ---
 
