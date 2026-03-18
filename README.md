@@ -48,15 +48,27 @@ In the RevenueCat dashboard, go to **Apps and providers → Test configuration**
 
 New projects automatically get a Test Store pre-configured with sample products.
 
+![RevenueCat overview showing the onboarding checklist and first-purchase path](./images/01-overview-checklist.jpg)
+
+*The project overview is a good sanity check that you're still connected to the Test Store flow while setting things up.*
+
 ### 2. Configure test products and offerings
 
 Go to **Product catalog → Products** and create products for the Test Store. Then attach them to an offering under **Product catalog → Offerings**.
 
 You can also create Test Store products directly on the offering edit page if you have an existing offering.
 
+![RevenueCat product catalog showing products and offering configuration](./images/02-product-catalog.jpg)
+
+*Make sure products are not just created, but actually attached to a current offering.*
+
 ### 3. Initialize the SDK with your Test Store API key
 
 Use the Test Store API key wherever you initialize the SDK:
+
+![RevenueCat API keys page showing the Test Store SDK key entry](./images/03-api-keys.jpg)
+
+*Use the SDK API key for your Test Store app when configuring the client SDK. Keep it separate from production platform keys.*
 
 **Swift (iOS)**
 ```swift
@@ -106,6 +118,8 @@ Test Store subscriptions renew on an accelerated schedule and cancel after 5 ren
 ## Controlling Sandbox Access
 
 By default, all Test Store purchases grant entitlements. You can scope this using **Sandbox Testing Access** in Project Settings:
+
+![RevenueCat Project Settings showing Sandbox testing access controls](./images/04-sandbox-access.jpg)
 
 - **Anybody** *(default)*: all test purchases grant entitlements
 - **Test user IDs only**: only specific app user IDs receive entitlements — useful if real user IDs overlap with test sessions
